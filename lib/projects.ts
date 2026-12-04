@@ -52,7 +52,7 @@ export const projects: Project[] = [
     longName: "Mayo Obesity Staging Index",
     tagline: "Decision support and prospective validation for bariatric surgery.",
     description:
-      "A staging algorithm and clinical audit platform for bariatric surgery, validated on 3,097 patients. MOSI scores patients across BMI, comorbidities, and severity to recommend procedures and target weight-loss tiers.",
+      "A staging framework and clinical audit platform for metabolic and bariatric surgery, published in Obesity Surgery and derived from 3,192 patients. MOSI stages patients across BMI class, metabolic organ disease burden, and systemic impairment to support procedure selection and weight-loss targets.",
     status: "validation",
     phases: ["risk-stratification", "outcomes-validation"],
     liveUrl: "https://sorrad.github.io/MOSI-System/",
@@ -61,7 +61,7 @@ export const projects: Project[] = [
     collaborators: ["mayo-clinic-mars"],
     featured: true,
     order: 1,
-    lastUpdated: "2026-04-01",
+    lastUpdated: "2026-12-04",
     // Interactive demo rendered on the project page; see components/lab/mosi-demo.tsx.
     media: [],
     modelCard: {
@@ -83,12 +83,12 @@ export const projects: Project[] = [
       modelPipeline:
         "Rule-guided staging and decision-support workflow with prospective external validation in progress.",
       validationStatus:
-        "Derivation and publication complete; prospective external multi-site validation is in progress.",
+        "Derivation cohort published in Obesity Surgery (2026); prospective external multi-site validation is in progress.",
       deploymentReadiness:
         "Validation phase. Available as a clinical decision-support aid, not for autonomous use.",
       limitations:
         "Derived from Mayo Clinic data and not yet characterized across all populations or revisional surgery contexts.",
-      relatedPublications: ["mosi-novel-classification-2026"],
+      relatedPublications: ["mosi-obesity-surgery-2026", "mosi-novel-classification-2026"],
     },
   },
   {
