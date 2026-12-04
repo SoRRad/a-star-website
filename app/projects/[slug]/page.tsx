@@ -3,7 +3,7 @@ import dynamic from "next/dynamic";
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, ExternalLink, Github, Mail, Newspaper } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookOpen, ExternalLink, Github, Mail, Newspaper } from "lucide-react";
 import { projects } from "@/lib/projects";
 import { team } from "@/lib/team";
 import { collaborators } from "@/lib/collaborators";
@@ -85,6 +85,13 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   const relatedTalks = getTalksByProject(slug);
   const projectNews = getNewsByProject(slug);
   const latestPress = projectNews.find((item) => item.category === "press");
+  // The model card lists the project's key paper first; fall back to any linked publication.
+  const keyPublication = [
+    ...project.modelCard.relatedPublications.map((pubSlug) =>
+      relatedPubs.find((p) => p.slug === pubSlug),
+    ),
+    ...relatedPubs,
+  ].find((p) => p?.url && p.type !== "conference-abstract");
   const isGoNoGoNet = slug === "gonogonet";
   const isMosi = slug === "mosi";
   const isSiris = slug === "siris";
@@ -150,6 +157,14 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
               <a href={project.githubUrl} target="_blank" rel="noopener noreferrer">
                 <Github className="h-4 w-4" />
                 View on GitHub
+              </a>
+            </Button>
+          )}
+          {keyPublication?.url && (
+            <Button asChild variant="outline" size="lg">
+              <a href={keyPublication.url} target="_blank" rel="noopener noreferrer">
+                <BookOpen className="h-4 w-4" />
+                Read the publication
               </a>
             </Button>
           )}
