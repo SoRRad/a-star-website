@@ -60,6 +60,39 @@ export type Publication = {
 
 export const publications: Publication[] = [
   {
+    slug: "mosi-obesity-surgery-2026",
+    title: "The Mayo Obesity Staging Index (MOSI): A Novel Staging Framework for Metabolic Surgery",
+    authors: [
+      "Alomar A",
+      "Shahriarirad R",
+      "Klim J",
+      "Tish S",
+      "El Ghazal N",
+      "Migliorini A",
+      "Mundi MS",
+      "Kellogg TA",
+      "Ghanem OM",
+      "Laplante S",
+    ],
+    venue: "Obesity Surgery",
+    year: 2026,
+    date: "2026-11-21",
+    type: "original-research",
+    status: "published",
+    doi: "10.1007/s11695-026-09052-y",
+    pmid: "43066824",
+    url: "https://link.springer.com/article/10.1007/s11695-026-09052-y",
+    abstract:
+      "Despite marked heterogeneity in metabolic burden and end-organ involvement among patients with obesity, no widely adopted framework captures this complexity. In a retrospective single-center cohort of 3,192 adults who underwent primary sleeve gastrectomy, Roux-en-Y gastric bypass, or BPD-DS/SADI-S between 2008 and 2023, MOSI staged patients across three domains: BMI class (M), metabolic organ disease burden (O), and systemic impairment (Si). The rate of optimal clinical response (total weight loss of at least 20% at 12 months) declined across stages, from 91.6% in Stage I to 87.4%, 80.3%, and 58.5% in Stages II to IV, and higher stage remained independently associated with lower odds of optimal response after adjustment for procedure, age, and sex. MOSI provides a clinically interpretable staging framework that may serve as a foundation for severity-adjusted treatment comparisons across evolving therapeutic modalities.",
+    projects: ["mosi"],
+    team: ["abdulrahman-alomar", "reza-shahriarirad", "omar-ghanem", "simon-laplante"],
+    themes: ["bariatric-surgery", "clinical-decision-support", "outcomes"],
+    tags: ["MOSI", "Bariatric Surgery", "Metabolic Surgery", "Obesity Staging", "Risk Stratification"],
+    featured: true,
+    selected: true,
+    order: 0,
+  },
+  {
     slug: "mosi-novel-classification-2026",
     title:
       "Mayo Obesity Staging and Indication (MOSI): A Novel Obesity Classification System in the Era of Medical, Endoscopic and Surgical Treatments",
@@ -67,7 +100,8 @@ export const publications: Publication[] = [
     venue: "Surgery for Obesity and Related Diseases",
     year: 2026,
     date: "2026-01-01",
-    type: "original-research",
+    // Meeting abstract published in SOARD; the full paper is mosi-obesity-surgery-2026.
+    type: "conference-abstract",
     status: "published",
     url: "https://www.soard.org/article/S1550-7289(26)00376-X/fulltext",
     projects: ["mosi"],

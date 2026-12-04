@@ -54,6 +54,37 @@ export type NewsItem = {
 
 export const news: NewsItem[] = [
   {
+    slug: "mosi-published-obesity-surgery-2026",
+    title: "MOSI Published in Obesity Surgery",
+    date: "2026-11-21",
+    category: "publication",
+    summary:
+      "\u201cThe Mayo Obesity Staging Index (MOSI): A Novel Staging Framework for Metabolic Surgery\u201d has been published in Obesity Surgery.",
+    details:
+      "In 3,192 bariatric surgery patients, MOSI separated candidates into four stages with meaningfully different weight-loss outcomes, offering a framework for severity-adjusted comparisons across treatments.",
+    excerpt:
+      "The A-STAR Lab's Mayo Obesity Staging Index (MOSI), a staging framework for metabolic surgery, has been published in Obesity Surgery.",
+    body: `The A-STAR Lab's study "The Mayo Obesity Staging Index (MOSI): A Novel Staging Framework for Metabolic Surgery" was published online in Obesity Surgery on November 21, 2026. Dr. Abdulrahman Alomar is the first author and Dr. Simon J. Laplante the senior author, with Dr. Reza Shahriarirad, Dr. Omar M. Ghanem, and colleagues from the Division of Metabolic and Abdominal Wall Reconstructive Surgery and the Division of Endocrinology at Mayo Clinic.
+
+Patients with obesity vary widely in metabolic burden and end-organ involvement, yet no widely adopted framework captures that complexity. [MOSI](/projects/mosi) stages bariatric surgery candidates across three domains: BMI class (M), metabolic organ disease burden (O), and systemic impairment (Si).
+
+In a retrospective cohort of 3,192 adults who underwent primary sleeve gastrectomy, Roux-en-Y gastric bypass, or BPD-DS/SADI-S at Mayo Clinic between 2008 and 2023, the share of patients reaching an optimal clinical response, at least 20% total weight loss at 12 months, fell steadily with stage: 91.6% in Stage I, 87.4% in Stage II, 80.3% in Stage III, and 58.5% in Stage IV. Higher stage remained independently associated with lower odds of that response after adjusting for procedure, age, and sex.
+
+The authors conclude that MOSI offers a clinically interpretable way to separate candidates into distinct severity groups, and a foundation for comparing outcomes across today's surgical, endoscopic, and medical treatments for obesity.
+
+The publication follows MOSI's recognition this fall, including a Poster of Distinction at the [32nd Annual Balfour Surgery Research Symposium](/news/balfour-symposium-2026) and Best Oral Presentation at the [2026 Minnesota Surgical Society Annual Meeting](/news/minnesota-surgical-society-2026).`,
+    people: ["abdulrahman-alomar", "reza-shahriarirad", "omar-ghanem", "simon-laplante"],
+    projects: ["mosi"],
+    publications: ["mosi-obesity-surgery-2026"],
+    tags: ["Publication", "MOSI", "Obesity Surgery", "Bariatric Surgery", "Metabolic Surgery", "Obesity Staging"],
+    externalLink: "https://link.springer.com/article/10.1007/s11695-026-09052-y",
+    relatedLinks: [
+      { label: "PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/43066824/" },
+      { label: "MOSI web tool", url: "https://sorrad.github.io/MOSI-System/" },
+    ],
+    featured: false,
+  },
+  {
     slug: "minnesota-surgical-society-2026",
     title:
       "Dr. Abdulrahman Alomar Wins Best Oral Presentation at the 2026 Minnesota Surgical Society Annual Meeting",

@@ -55,7 +55,7 @@ function ProjectSignature({ slug }: { slug: string }) {
           {[
             ["Tier B target", "≥ 15% TWL"],
             ["Procedure review", "SG / RYGB"],
-            ["Validation", "3,097 patients"],
+            ["Derivation", "3,192 patients"],
           ].map(([k, v]) => (
             <div key={k} className="flex items-center justify-between text-[11px]">
               <span className="text-white/45">{k}</span>
