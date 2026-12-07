@@ -19,10 +19,10 @@ export type NewsRelatedLink = {
 
 /** A social media post about the item, shown as a link card on the article. */
 export type NewsSocialPost = {
-  platform: "x" | "linkedin";
+  platform: "x" | "linkedin" | "instagram";
   url: string;
-  author: string;
-  handle: string;
+  author?: string;
+  handle?: string;
   /** Date the post went up (YYYY-MM-DD). */
   date: string;
 };
@@ -54,6 +54,59 @@ export type NewsItem = {
 
 export const news: NewsItem[] = [
   {
+    slug: "mayo-clinic-news-network-mosi-2026",
+    title: "Mayo Clinic News Network Features MOSI, the Mayo Obesity Staging Index",
+    date: "2026-12-07",
+    category: "press",
+    summary:
+      "Mayo Clinic News Network reported on MOSI, the lab's staging system that rates obesity severity using more than BMI, following its publication in Obesity Surgery.",
+    details:
+      "MOSI combines BMI class, metabolic conditions, and organ involvement to assign one of four stages. KTTC and KIMT also covered the story.",
+    excerpt:
+      "\u201cMayo Clinic develops obesity staging system to assess disease severity beyond BMI\u201d: Mayo Clinic News Network on MOSI, the Mayo Obesity Staging Index.",
+    body: `On December 7, 2026, Mayo Clinic News Network published "Mayo Clinic develops obesity staging system to assess disease severity beyond BMI," a story on [MOSI](/projects/mosi), the Mayo Obesity Staging Index developed by the A-STAR Lab and colleagues in the Division of Metabolic and Abdominal Wall Reconstructive Surgery.
+
+BMI alone says little about how much obesity is affecting a person's health. MOSI combines BMI class, the number of metabolic conditions a patient has, such as high blood pressure, abnormal blood sugar including type 2 diabetes, obstructive sleep apnea, and high cholesterol, and the extent of organ involvement to assign one of four stages.
+
+The story describes the first evaluation of MOSI, the [study published in Obesity Surgery](/news/mosi-published-obesity-surgery-2026), which reviewed 3,192 adults who had their first bariatric surgery at Mayo Clinic between 2008 and 2023. Patients in higher stages were less likely to reach at least 20% total body weight loss at one year. Because that evaluation covers surgical patients, the team's longer-term goal is to study the framework across other obesity treatments, including medications and endoscopic therapies.
+
+Local news covered the story the same day: KTTC with "[Mayo Clinic researchers develop obesity staging system that looks beyond BMI](https://www.kttc.com/2026/12/07/mayo-clinic-researchers-develop-obesity-staging-system-that-looks-beyond-bmi/)" and KIMT with "[Mayo Clinic creates new tool to measure obesity severity](https://www.kimt.com/news/mayo-clinic-creates-new-tool-to-measure-obesity-severity/article_a93f6bb5-6016-48a8-a928-01712c2fa545.html)." Mayo Clinic also shared the story on X, and it was posted on Instagram.`,
+    people: ["abdulrahman-alomar", "reza-shahriarirad", "omar-ghanem", "simon-laplante"],
+    projects: ["mosi"],
+    publications: ["mosi-obesity-surgery-2026"],
+    tags: ["Press", "Mayo Clinic News Network", "MOSI", "Obesity Staging", "Bariatric Surgery", "Metabolic Surgery"],
+    relatedLinks: [
+      {
+        label: "Read on Mayo Clinic News Network",
+        url: "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-develops-obesity-staging-system-to-assess-disease-severity-beyond-bmi/",
+      },
+      {
+        label: "KTTC: Mayo Clinic researchers develop obesity staging system",
+        url: "https://www.kttc.com/2026/12/07/mayo-clinic-researchers-develop-obesity-staging-system-that-looks-beyond-bmi/",
+      },
+      {
+        label: "KIMT: Mayo Clinic creates new tool to measure obesity severity",
+        url: "https://www.kimt.com/news/mayo-clinic-creates-new-tool-to-measure-obesity-severity/article_a93f6bb5-6016-48a8-a928-01712c2fa545.html",
+      },
+      { label: "Read the paper", url: "https://link.springer.com/article/10.1007/s11695-026-09052-y" },
+    ],
+    socialPosts: [
+      {
+        platform: "x",
+        url: "https://x.com/mayoclinic/status/2129984373248368834",
+        author: "Mayo Clinic",
+        handle: "mayoclinic",
+        date: "2026-12-07",
+      },
+      {
+        platform: "instagram",
+        url: "https://www.instagram.com/p/Dgp6lPuDwtU/",
+        date: "2026-12-07",
+      },
+    ],
+    featured: false,
+  },
+  {
     slug: "mosi-published-obesity-surgery-2026",
     title: "MOSI Published in Obesity Surgery",
     date: "2026-11-21",
@@ -80,6 +133,10 @@ The publication follows MOSI's recognition this fall, including a Poster of Dist
     externalLink: "https://link.springer.com/article/10.1007/s11695-026-09052-y",
     relatedLinks: [
       { label: "PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/43066824/" },
+      {
+        label: "Mayo Clinic News Network story",
+        url: "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-develops-obesity-staging-system-to-assess-disease-severity-beyond-bmi/",
+      },
       { label: "MOSI web tool", url: "https://sorrad.github.io/MOSI-System/" },
     ],
     featured: false,
