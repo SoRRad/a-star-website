@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight, ExternalLink, Linkedin } from "lucide-react";
+import { ArrowLeft, ArrowRight, ExternalLink, Instagram, Linkedin } from "lucide-react";
 import { CategoryPill } from "@/components/news/category-pill";
 import { NewsCard } from "@/components/news/news-card";
 import { NewsGallery } from "@/components/news/news-gallery";
@@ -320,8 +320,11 @@ function SafeLinkButton({ href, label }: { href: string; label: string }) {
 
 function SocialPostCard({ post }: { post: NewsSocialPost }) {
   if (!isExternalHref(post.url)) return null;
-  const Icon = post.platform === "x" ? XLogo : Linkedin;
-  const platformName = post.platform === "x" ? "X" : "LinkedIn";
+  const { Icon, platformName } = {
+    x: { Icon: XLogo, platformName: "X" },
+    linkedin: { Icon: Linkedin, platformName: "LinkedIn" },
+    instagram: { Icon: Instagram, platformName: "Instagram" },
+  }[post.platform];
   const date = new Date(post.date + "T00:00:00").toLocaleDateString("en-US", {
     month: "short",
     day: "numeric",
@@ -339,9 +342,12 @@ function SocialPostCard({ post }: { post: NewsSocialPost }) {
         <Icon className="h-4 w-4" />
       </span>
       <span className="min-w-0 flex-1">
-        <span className="block text-sm font-semibold text-[var(--color-foreground)]">{post.author}</span>
+        <span className="block text-sm font-semibold text-[var(--color-foreground)]">
+          {post.author ?? `${platformName} post`}
+        </span>
         <span className="block font-mono text-xs text-[var(--color-muted-foreground)]">
-          @{post.handle} &middot; {date}
+          {post.handle ? <>@{post.handle} &middot; </> : null}
+          {date}
         </span>
       </span>
       <span className="inline-flex shrink-0 items-center gap-1 text-sm font-medium text-[var(--color-accent)] group-hover:underline">
