@@ -158,7 +158,7 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
           {item.socialPosts?.length ? (
             <section className="mt-10">
               <h2 className="font-display text-xl font-semibold tracking-normal">Shared on social media</h2>
-              <div className={`mt-4 grid gap-3 ${item.socialPosts.length > 1 ? "sm:grid-cols-2" : ""}`}>
+              <div className="mt-4 grid gap-3">
                 {item.socialPosts.map((post) => (
                   <SocialPostCard key={post.url} post={post} />
                 ))}

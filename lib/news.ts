@@ -70,7 +70,7 @@ BMI alone says little about how much obesity is affecting a person's health. MOS
 
 The story describes the first evaluation of MOSI, the [study published in Obesity Surgery](/news/mosi-published-obesity-surgery-2026), which reviewed 3,192 adults who had their first bariatric surgery at Mayo Clinic between 2008 and 2023. Patients in higher stages were less likely to reach at least 20% total body weight loss at one year. Because that evaluation covers surgical patients, the team's longer-term goal is to study the framework across other obesity treatments, including medications and endoscopic therapies.
 
-Local news covered the story the same day: KTTC with "[Mayo Clinic researchers develop obesity staging system that looks beyond BMI](https://www.kttc.com/2026/12/07/mayo-clinic-researchers-develop-obesity-staging-system-that-looks-beyond-bmi/)" and KIMT with "[Mayo Clinic creates new tool to measure obesity severity](https://www.kimt.com/news/mayo-clinic-creates-new-tool-to-measure-obesity-severity/article_a93f6bb5-6016-48a8-a928-01712c2fa545.html)." The story was also shared on Instagram.`,
+Local news covered the story the same day: KTTC with "[Mayo Clinic researchers develop obesity staging system that looks beyond BMI](https://www.kttc.com/2026/12/07/mayo-clinic-researchers-develop-obesity-staging-system-that-looks-beyond-bmi/)" and KIMT with "[Mayo Clinic creates new tool to measure obesity severity](https://www.kimt.com/news/mayo-clinic-creates-new-tool-to-measure-obesity-severity/article_a93f6bb5-6016-48a8-a928-01712c2fa545.html)." Mayo Clinic also shared the story on X, and it was posted on Instagram.`,
     people: ["abdulrahman-alomar", "reza-shahriarirad", "omar-ghanem", "simon-laplante"],
     projects: ["mosi"],
     publications: ["mosi-obesity-surgery-2026"],
@@ -91,6 +91,13 @@ Local news covered the story the same day: KTTC with "[Mayo Clinic researchers d
       { label: "Read the paper", url: "https://link.springer.com/article/10.1007/s11695-026-09052-y" },
     ],
     socialPosts: [
+      {
+        platform: "x",
+        url: "https://x.com/mayoclinic/status/2129984373248368834",
+        author: "Mayo Clinic",
+        handle: "mayoclinic",
+        date: "2026-12-07",
+      },
       {
         platform: "instagram",
         url: "https://www.instagram.com/p/Dgp6lPuDwtU/",
