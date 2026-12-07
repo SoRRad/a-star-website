@@ -325,11 +325,14 @@ function SocialPostCard({ post }: { post: NewsSocialPost }) {
     linkedin: { Icon: Linkedin, platformName: "LinkedIn" },
     instagram: { Icon: Instagram, platformName: "Instagram" },
   }[post.platform];
-  const date = new Date(post.date + "T00:00:00").toLocaleDateString("en-US", {
-    month: "short",
-    day: "numeric",
-    year: "numeric",
-  });
+  const date = post.date
+    ? new Date(post.date + "T00:00:00").toLocaleDateString("en-US", {
+        month: "short",
+        day: "numeric",
+        year: "numeric",
+      })
+    : null;
+  const subtitle = [post.handle && `@${post.handle}`, date].filter(Boolean).join(" \u00b7 ");
 
   return (
     <a
@@ -345,10 +348,9 @@ function SocialPostCard({ post }: { post: NewsSocialPost }) {
         <span className="block text-sm font-semibold text-[var(--color-foreground)]">
           {post.author ?? `${platformName} post`}
         </span>
-        <span className="block font-mono text-xs text-[var(--color-muted-foreground)]">
-          {post.handle ? <>@{post.handle} &middot; </> : null}
-          {date}
-        </span>
+        {subtitle && (
+          <span className="block font-mono text-xs text-[var(--color-muted-foreground)]">{subtitle}</span>
+        )}
       </span>
       <span className="inline-flex shrink-0 items-center gap-1 text-sm font-medium text-[var(--color-accent)] group-hover:underline">
         View on {platformName}

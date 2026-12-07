@@ -24,7 +24,7 @@ export type NewsSocialPost = {
   author?: string;
   handle?: string;
   /** Date the post went up (YYYY-MM-DD). */
-  date: string;
+  date?: string;
 };
 
 export type NewsItem = {
@@ -102,6 +102,10 @@ Local news covered the story the same day: KTTC with "[Mayo Clinic researchers d
         platform: "instagram",
         url: "https://www.instagram.com/p/Dgp6lPuDwtU/",
         date: "2026-12-07",
+      },
+      {
+        platform: "linkedin",
+        url: "https://lnkd.in/p/gnegUywW",
       },
     ],
     featured: false,
