@@ -61,7 +61,7 @@ export const news: NewsItem[] = [
     summary:
       "Mayo Clinic News Network reported on MOSI, the lab's staging system that rates obesity severity using more than BMI, following its publication in Obesity Surgery.",
     details:
-      "MOSI combines BMI class, metabolic conditions, and organ involvement to assign one of four stages. KTTC and KIMT also covered the story.",
+      "MOSI combines BMI class, metabolic conditions, and organ involvement to assign one of four stages. KTTC, KIMT, and KAAL also covered the story.",
     excerpt:
       "\u201cMayo Clinic develops obesity staging system to assess disease severity beyond BMI\u201d: Mayo Clinic News Network on MOSI, the Mayo Obesity Staging Index.",
     body: `On December 7, 2026, Mayo Clinic News Network published "Mayo Clinic develops obesity staging system to assess disease severity beyond BMI," a story on [MOSI](/projects/mosi), the Mayo Obesity Staging Index developed by the A-STAR Lab and colleagues in the Division of Metabolic and Abdominal Wall Reconstructive Surgery.
@@ -70,7 +70,7 @@ BMI alone says little about how much obesity is affecting a person's health. MOS
 
 The story describes the first evaluation of MOSI, the [study published in Obesity Surgery](/news/mosi-published-obesity-surgery-2026), which reviewed 3,192 adults who had their first bariatric surgery at Mayo Clinic between 2008 and 2023. Patients in higher stages were less likely to reach at least 20% total body weight loss at one year. Because that evaluation covers surgical patients, the team's longer-term goal is to study the framework across other obesity treatments, including medications and endoscopic therapies.
 
-Local news covered the story the same day: KTTC with "[Mayo Clinic researchers develop obesity staging system that looks beyond BMI](https://www.kttc.com/2026/12/07/mayo-clinic-researchers-develop-obesity-staging-system-that-looks-beyond-bmi/)" and KIMT with "[Mayo Clinic creates new tool to measure obesity severity](https://www.kimt.com/news/mayo-clinic-creates-new-tool-to-measure-obesity-severity/article_a93f6bb5-6016-48a8-a928-01712c2fa545.html)." Mayo Clinic also shared the story on X, and it was posted on Instagram.`,
+Local news also covered the story: KTTC with "[Mayo Clinic researchers develop obesity staging system that looks beyond BMI](https://www.kttc.com/2026/12/07/mayo-clinic-researchers-develop-obesity-staging-system-that-looks-beyond-bmi/)" and KIMT with "[Mayo Clinic creates new tool to measure obesity severity](https://www.kimt.com/news/mayo-clinic-creates-new-tool-to-measure-obesity-severity/article_a93f6bb5-6016-48a8-a928-01712c2fa545.html)," and KAAL with "[Mayo Clinic develops new system to track obesity](https://www.kaaltv.com/news/top-news/mayo-clinic-develops-new-system-to-track-obesity/)." Mayo Clinic also shared the story on X, and it was posted on Instagram.`,
     people: ["abdulrahman-alomar", "reza-shahriarirad", "omar-ghanem", "simon-laplante"],
     projects: ["mosi"],
     publications: ["mosi-obesity-surgery-2026"],
@@ -87,6 +87,10 @@ Local news covered the story the same day: KTTC with "[Mayo Clinic researchers d
       {
         label: "KIMT: Mayo Clinic creates new tool to measure obesity severity",
         url: "https://www.kimt.com/news/mayo-clinic-creates-new-tool-to-measure-obesity-severity/article_a93f6bb5-6016-48a8-a928-01712c2fa545.html",
+      },
+      {
+        label: "KAAL: Mayo Clinic develops new system to track obesity",
+        url: "https://www.kaaltv.com/news/top-news/mayo-clinic-develops-new-system-to-track-obesity/",
       },
       { label: "Read the paper", url: "https://link.springer.com/article/10.1007/s11695-026-09052-y" },
     ],
