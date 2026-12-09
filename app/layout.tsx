@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
 import Script from "next/script";
-import { Bricolage_Grotesque, Geist, Geist_Mono, Orbitron } from "next/font/google";
+import localFont from "next/font/local";
 import { SiteHeader } from "@/components/site/header";
 import { SiteFooter } from "@/components/site/footer";
 import { ScrollToTop } from "@/components/site/scroll-to-top";
@@ -13,29 +13,34 @@ import { defaultOgImage } from "@/lib/metadata";
 import { corporateSafeDetectScript } from "@/lib/corporate-safe";
 import "./globals.css";
 
-const sans = Geist({
+// Self-hosted latin subsets of the Google fonts (variable weight axes), so a
+// flaky fonts.googleapis.com response can't fail the build.
+const sans = localFont({
+  src: "./fonts/geist-latin.woff2",
   variable: "--font-geist",
-  subsets: ["latin"],
+  weight: "100 900",
   display: "swap",
 });
 
-const mono = Geist_Mono({
+const mono = localFont({
+  src: "./fonts/geist-mono-latin.woff2",
   variable: "--font-geist-mono",
-  subsets: ["latin"],
+  weight: "100 900",
   display: "swap",
 });
 
-const display = Bricolage_Grotesque({
+const display = localFont({
+  src: "./fonts/bricolage-grotesque-latin.woff2",
   variable: "--font-bricolage",
-  subsets: ["latin"],
+  weight: "200 800",
   display: "swap",
 });
 
-const technical = Orbitron({
+const technical = localFont({
+  src: "./fonts/orbitron-latin.woff2",
   variable: "--font-orbitron",
-  subsets: ["latin"],
+  weight: "700 900",
   display: "swap",
-  weight: ["700", "800", "900"],
 });
 
 export const metadata: Metadata = {
