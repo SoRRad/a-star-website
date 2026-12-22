@@ -259,11 +259,26 @@ function renderBody(body: string) {
     .split(/\n\s*\n/)
     .map((paragraph) => paragraph.trim())
     .filter(Boolean)
-    .map((paragraph) => (
-      <p key={paragraph} className="text-pretty">
-        {renderInlineMarkdownLinks(paragraph)}
-      </p>
-    ));
+    .map((paragraph) => {
+      const lines = paragraph.split("\n");
+      // A block whose every line starts with "- " is a bullet list.
+      if (lines.every((line) => line.startsWith("- "))) {
+        return (
+          <ul key={paragraph} className="list-disc space-y-2 pl-5 marker:text-[var(--color-accent)]">
+            {lines.map((line) => (
+              <li key={line} className="text-pretty">
+                {renderInlineMarkdownLinks(line.slice(2))}
+              </li>
+            ))}
+          </ul>
+        );
+      }
+      return (
+        <p key={paragraph} className="text-pretty">
+          {renderInlineMarkdownLinks(paragraph)}
+        </p>
+      );
+    });
 }
 
 function renderInlineMarkdownLinks(text: string) {
