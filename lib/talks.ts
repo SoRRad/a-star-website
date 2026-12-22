@@ -33,6 +33,24 @@ export type Talk = {
 
 export const talks: Talk[] = [
   {
+    slug: "ibc-oxford-webinar-145-touch-surgery-ai-2026",
+    title: "Touch Surgery, AI and Gastrointestinal Surgery",
+    speaker: "Dr. Simon J. Laplante",
+    speakerSlug: "simon-laplante",
+    date: "2026-12-08",
+    displayDate: "December 8, 2026",
+    year: 2026,
+    venue: "145th IBC\u2013University of Oxford Surgery Webinar",
+    location: "Online",
+    type: "webinar",
+    status: "completed",
+    description:
+      "Dr. Simon J. Laplante was featured in the 145th IBC\u2013University of Oxford Surgery Webinar, a live online session on Touch Surgery, artificial intelligence, and gastrointestinal surgery.",
+    videoUrl: "https://www.youtube.com/live/IeFepmApbWI",
+    projects: [],
+    tags: ["Oxford", "Webinar", "Touch Surgery", "Surgical AI", "Gastrointestinal Surgery"],
+  },
+  {
     slug: "computer-vision-assisted-surgery-asmbs-mn-2025",
     title: "Computer Vision Assisted Surgery: Current Landscape and Future Directions",
     speaker: "Dr. Simon J. Laplante",
