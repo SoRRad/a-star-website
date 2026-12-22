@@ -56,41 +56,63 @@ export const news: NewsItem[] = [
   {
     slug: "ibc-oxford-webinar-145-2026",
     title:
-      "Dr. Simon J. Laplante Chairs the Touch Surgery and AI Session at the 145th IBC\u2013University of Oxford Surgery Webinar",
+      "Dr. Simon J. Laplante Chairs the 145th IBC\u2013University of Oxford Surgery Webinar on Touch Surgery, AI and Gastrointestinal Surgery",
     date: "2026-12-08",
     category: "lab-update",
     image: "/news/ibc-oxford-webinar-145-2026.jpg",
     imageAlt:
-      "Title card for the 145th IBC\u2013University of Oxford Surgery Webinar, Touch Surgery, AI and Gastrointestinal Surgery, with Dr. Simon J. Laplante as session chair.",
+      "Title card for the 145th IBC\u2013University of Oxford Surgery Webinar, Touch Surgery, AI and Gastrointestinal Surgery, chaired by Dr. Simon J. Laplante, with the program of three talks.",
     images: [
       {
         src: "/news/ibc-oxford-webinar-145-2026.jpg",
-        alt: "Title card for the 145th IBC\u2013University of Oxford Surgery Webinar, Touch Surgery, AI and Gastrointestinal Surgery, with Dr. Simon J. Laplante as session chair.",
+        alt: "Title card for the 145th IBC\u2013University of Oxford Surgery Webinar, Touch Surgery, AI and Gastrointestinal Surgery, chaired by Dr. Simon J. Laplante, with the program of three talks.",
         caption:
-          "Dr. Simon J. Laplante chaired the Touch Surgery and AI session of the 145th IBC\u2013University of Oxford Surgery Webinar.",
+          "Dr. Simon J. Laplante chaired the 145th IBC\u2013University of Oxford Surgery Webinar, \u201cTouch Surgery, AI and Gastrointestinal Surgery.\u201d",
       },
     ],
     summary:
-      "Dr. Simon J. Laplante chaired the Touch Surgery and AI session of the 145th IBC\u2013University of Oxford Surgery Webinar, \u201cTouch Surgery, AI and Gastrointestinal Surgery.\u201d",
+      "Dr. Simon J. Laplante chaired the 145th IBC\u2013University of Oxford Surgery Webinar, \u201cTouch Surgery, AI and Gastrointestinal Surgery,\u201d with talks on connected surgical intelligence, AI video review, and AI-assisted anatomy identification in cholecystectomy.",
     details:
-      "The live online webinar was held on December 8, 2026, as part of the IBC\u2013University of Oxford surgery webinar series. The full recording is available on YouTube.",
+      "The International Bariatric Club (IBC) webinar was streamed live on December 8, 2026, with moderators Prof. Luiz Alfredo d'Almeida and Dr. Aung Myint Oo. The full recording is available on YouTube.",
     excerpt:
-      "Dr. Simon J. Laplante chaired the Touch Surgery and AI session of the 145th IBC\u2013University of Oxford Surgery Webinar, \u201cTouch Surgery, AI and Gastrointestinal Surgery,\u201d on December 8, 2026.",
-    body: `On December 8, 2026, Dr. Simon J. Laplante chaired the Touch Surgery and AI session of the 145th IBC\u2013University of Oxford Surgery Webinar, "Touch Surgery, AI and Gastrointestinal Surgery."
+      "Dr. Simon J. Laplante chaired the 145th IBC\u2013University of Oxford Surgery Webinar, \u201cTouch Surgery, AI and Gastrointestinal Surgery,\u201d streamed live on December 8, 2026.",
+    body: `On December 8, 2026, Dr. Simon J. Laplante chaired the 145th IBC\u2013University of Oxford Surgery Webinar, "Touch Surgery, AI and Gastrointestinal Surgery," hosted by the International Bariatric Club (IBC) and streamed live to an international audience.
 
-The IBC\u2013University of Oxford webinar series brings surgeons together online each week to discuss developments across bariatric, metabolic, and gastrointestinal surgery. This edition focused on surgical simulation through Touch Surgery and on the role of artificial intelligence in gastrointestinal surgery, themes at the center of the A-STAR Lab's work on surgical AI, computer vision, and education.
+The session was moderated by Prof. Luiz Alfredo d'Almeida (America Medical City, Rio de Janeiro, and IRCAD Latin America) and Dr. Aung Myint Oo (Tan Tock Seng Hospital, Singapore), and its program looked at how artificial intelligence and connected technology are changing the operating room:
 
-The full session is available to watch on [YouTube](https://www.youtube.com/live/IeFepmApbWI).`,
+- "Beyond Robotics: From today's robotic ecosystem to the next generation of connected surgical intelligence," by Dr. Gabriel Diaz Del Gobbo (Althaia Foundation, Spain)
+- "Learning From Every Operation: How AI Video Review Is Changing Surgical Practice," by Dr. Sunil Bhoyrul (Olde Del Mar Surgical and Scripps Health, California, USA)
+- "Advancing Surgical Intelligence Through Responsible Collaboration: Clinical Proof of Concept for AI-Assisted Anatomical Identification in Cholecystectomy," by Ms. Aimee Bambury and Dr. Hrishiraj Sen (Digital Technologies, Medtronic)
+
+These themes, from surgical video review to AI-assisted recognition of anatomy during cholecystectomy, sit close to the A-STAR Lab's own work on surgical computer vision, including [GoNoGoNet](/projects/gonogonet).
+
+The full session is available to watch on [YouTube](https://www.youtube.com/live/IeFepmApbWI), and the program is listed on the [IBC website](https://www.ibcclub.org/event-info/145-th-ibc-oxford-university-webinar-1).`,
     people: ["simon-laplante"],
     projects: [],
     publications: [],
-    tags: ["Webinar", "Oxford", "Session Chair", "Touch Surgery", "Surgical AI", "Gastrointestinal Surgery"],
+    tags: [
+      "Webinar",
+      "Oxford",
+      "International Bariatric Club",
+      "Session Chair",
+      "Touch Surgery",
+      "Surgical AI",
+      "Surgical Video",
+      "Gastrointestinal Surgery",
+    ],
     externalLink: "https://www.youtube.com/live/IeFepmApbWI",
-    relatedLinks: [{ label: "Watch the recording", url: "https://www.youtube.com/live/IeFepmApbWI" }],
+    relatedLinks: [
+      { label: "Watch the recording", url: "https://www.youtube.com/live/IeFepmApbWI" },
+      {
+        label: "IBC event page",
+        url: "https://www.ibcclub.org/event-info/145-th-ibc-oxford-university-webinar-1",
+      },
+    ],
     featured: false,
     // Shown via the Talks list on /events; omit from the news side of the timeline to avoid duplication.
     displayInTimeline: false,
   },
+
   {
     slug: "mayo-clinic-news-network-mosi-2026",
     title: "Mayo Clinic News Network Features MOSI, the Mayo Obesity Staging Index",

@@ -45,7 +45,8 @@ export const talks: Talk[] = [
     type: "session-chair",
     status: "completed",
     description:
-      "Dr. Simon J. Laplante chaired the Touch Surgery and AI session of the 145th IBC\u2013University of Oxford Surgery Webinar, a live online session on Touch Surgery, artificial intelligence, and gastrointestinal surgery.",
+      "Dr. Simon J. Laplante chaired the 145th IBC\u2013University of Oxford Surgery Webinar, with talks on connected surgical intelligence beyond robotics, AI video review, and AI-assisted anatomical identification in cholecystectomy. Moderated by Prof. Luiz Alfredo d'Almeida and Dr. Aung Myint Oo.",
+    url: "https://www.ibcclub.org/event-info/145-th-ibc-oxford-university-webinar-1",
     videoUrl: "https://www.youtube.com/live/IeFepmApbWI",
     projects: [],
     tags: ["Oxford", "Webinar", "Session Chair", "Touch Surgery", "Surgical AI", "Gastrointestinal Surgery"],
