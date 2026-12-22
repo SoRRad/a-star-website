@@ -42,13 +42,13 @@ export const talks: Talk[] = [
     year: 2026,
     venue: "145th IBC\u2013University of Oxford Surgery Webinar",
     location: "Online",
-    type: "webinar",
+    type: "session-chair",
     status: "completed",
     description:
-      "Dr. Simon J. Laplante was featured in the 145th IBC\u2013University of Oxford Surgery Webinar, a live online session on Touch Surgery, artificial intelligence, and gastrointestinal surgery.",
+      "Dr. Simon J. Laplante chaired the Touch Surgery and AI session of the 145th IBC\u2013University of Oxford Surgery Webinar, a live online session on Touch Surgery, artificial intelligence, and gastrointestinal surgery.",
     videoUrl: "https://www.youtube.com/live/IeFepmApbWI",
     projects: [],
-    tags: ["Oxford", "Webinar", "Touch Surgery", "Surgical AI", "Gastrointestinal Surgery"],
+    tags: ["Oxford", "Webinar", "Session Chair", "Touch Surgery", "Surgical AI", "Gastrointestinal Surgery"],
   },
   {
     slug: "computer-vision-assisted-surgery-asmbs-mn-2025",
