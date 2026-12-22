@@ -54,10 +54,59 @@ export type NewsItem = {
 
 export const news: NewsItem[] = [
   {
+    slug: "ibc-oxford-webinar-145-2026",
+    title:
+      "Dr. Simon J. Laplante Chairs the Touch Surgery and AI Session at the 145th IBC\u2013University of Oxford Surgery Webinar",
+    date: "2026-12-08",
+    category: "lab-update",
+    image: "/news/ibc-oxford-webinar-145-2026.jpg",
+    imageAlt:
+      "Title card for the 145th IBC\u2013University of Oxford Surgery Webinar, Touch Surgery, AI and Gastrointestinal Surgery, with Dr. Simon J. Laplante as session chair.",
+    images: [
+      {
+        src: "/news/ibc-oxford-webinar-145-2026.jpg",
+        alt: "Title card for the 145th IBC\u2013University of Oxford Surgery Webinar, Touch Surgery, AI and Gastrointestinal Surgery, with Dr. Simon J. Laplante as session chair.",
+        caption:
+          "Dr. Simon J. Laplante chaired the Touch Surgery and AI session of the 145th IBC\u2013University of Oxford Surgery Webinar.",
+      },
+    ],
+    summary:
+      "Dr. Simon J. Laplante chaired the Touch Surgery and AI session of the 145th IBC\u2013University of Oxford Surgery Webinar, \u201cTouch Surgery, AI and Gastrointestinal Surgery.\u201d",
+    details:
+      "The live online webinar was held on December 8, 2026, as part of the IBC\u2013University of Oxford surgery webinar series. The full recording is available on YouTube.",
+    excerpt:
+      "Dr. Simon J. Laplante chaired the Touch Surgery and AI session of the 145th IBC\u2013University of Oxford Surgery Webinar, \u201cTouch Surgery, AI and Gastrointestinal Surgery,\u201d on December 8, 2026.",
+    body: `On December 8, 2026, Dr. Simon J. Laplante chaired the Touch Surgery and AI session of the 145th IBC\u2013University of Oxford Surgery Webinar, "Touch Surgery, AI and Gastrointestinal Surgery."
+
+The IBC\u2013University of Oxford webinar series brings surgeons together online each week to discuss developments across bariatric, metabolic, and gastrointestinal surgery. This edition focused on surgical simulation through Touch Surgery and on the role of artificial intelligence in gastrointestinal surgery, themes at the center of the A-STAR Lab's work on surgical AI, computer vision, and education.
+
+The full session is available to watch on [YouTube](https://www.youtube.com/live/IeFepmApbWI).`,
+    people: ["simon-laplante"],
+    projects: [],
+    publications: [],
+    tags: ["Webinar", "Oxford", "Session Chair", "Touch Surgery", "Surgical AI", "Gastrointestinal Surgery"],
+    externalLink: "https://www.youtube.com/live/IeFepmApbWI",
+    relatedLinks: [{ label: "Watch the recording", url: "https://www.youtube.com/live/IeFepmApbWI" }],
+    featured: false,
+    // Shown via the Talks list on /events; omit from the news side of the timeline to avoid duplication.
+    displayInTimeline: false,
+  },
+  {
     slug: "mayo-clinic-news-network-mosi-2026",
     title: "Mayo Clinic News Network Features MOSI, the Mayo Obesity Staging Index",
     date: "2026-12-07",
     category: "press",
+    image: "/news/mayo-clinic-news-network-mosi-2026.jpg",
+    imageAlt:
+      "The Mayo Clinic News Network headline on MOSI, with Medscape, KTTC, KIMT, KAAL, and Newsy Today listed as additional coverage.",
+    images: [
+      {
+        src: "/news/mayo-clinic-news-network-mosi-2026.jpg",
+        alt: "The Mayo Clinic News Network headline on MOSI, with Medscape, KTTC, KIMT, KAAL, and Newsy Today listed as additional coverage.",
+        caption:
+          "Mayo Clinic News Network's story on MOSI, also covered by Medscape, KTTC, KIMT, KAAL, and Newsy Today.",
+      },
+    ],
     summary:
       "Mayo Clinic News Network reported on MOSI, the lab's staging system that rates obesity severity using more than BMI, following its publication in Obesity Surgery.",
     details:
@@ -127,6 +176,17 @@ Local news also covered the story: KTTC with "[Mayo Clinic researchers develop o
     title: "MOSI Published in Obesity Surgery",
     date: "2026-11-21",
     category: "publication",
+    image: "/news/mosi-obesity-surgery-2026.jpg",
+    imageAlt:
+      "Visual abstract of the MOSI study: three domains (BMI class, metabolic organ disease burden, systemic impairment) and optimal clinical response falling from 91.6% in Stage I to 58.5% in Stage IV.",
+    images: [
+      {
+        src: "/news/mosi-obesity-surgery-2026.jpg",
+        alt: "Visual abstract of the MOSI study: three domains (BMI class, metabolic organ disease burden, systemic impairment) and optimal clinical response falling from 91.6% in Stage I to 58.5% in Stage IV.",
+        caption:
+          "Visual abstract: in 3,192 patients, the share reaching at least 20% total weight loss at 12 months fell from 91.6% in Stage I to 87.4%, 80.3%, and 58.5% in Stages II to IV.",
+      },
+    ],
     summary:
       "\u201cThe Mayo Obesity Staging Index (MOSI): A Novel Staging Framework for Metabolic Surgery\u201d has been published in Obesity Surgery.",
     details:
@@ -496,6 +556,17 @@ Events like this are a small but meaningful way of connecting the lab's work bac
     title: "Dr. Simon J. Laplante Featured in ASMBS Webinar on AI in Surgery",
     date: "2025-01-24",
     category: "lab-update",
+    image: "/news/laplante-asmbs-ai-webinar-2025.jpg",
+    imageAlt:
+      "Title card for the ASMBS Bariatric Happy Hour webinar on AI in surgery, featuring Dr. Simon J. Laplante as guest panelist.",
+    images: [
+      {
+        src: "/news/laplante-asmbs-ai-webinar-2025.jpg",
+        alt: "Title card for the ASMBS Bariatric Happy Hour webinar on AI in surgery, featuring Dr. Simon J. Laplante as guest panelist.",
+        caption:
+          "Dr. Simon J. Laplante joined the ASMBS Bariatric Happy Hour as a guest panelist on AI in surgery.",
+      },
+    ],
     summary:
       "Dr. Simon J. Laplante appeared as a guest panelist in an ASMBS Bariatric Happy Hour webinar on AI in surgery.",
     details:
