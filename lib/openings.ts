@@ -20,6 +20,5 @@ export const openings: Opening[] = [
     applyUrl:
       "https://jobs.mayoclinic.org/job/rochester/research-fellow-in-surgical-ai/33647/92856889248",
     postedAt: "2026-04-01",
-    teamSlug: "ai-engineer-open",
   },
 ];
