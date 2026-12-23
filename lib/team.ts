@@ -174,23 +174,24 @@ export const team: TeamMember[] = [
     order: 7,
   },
   {
-    slug: "ai-engineer-open",
-    name: "AI Engineer",
+    slug: "jubair-rifat",
+    name: "Jubair Rifat",
     role: "Engineer",
-    affiliation: "Mayo Clinic · A-STAR Lab",
-    bio: "We are actively recruiting an AI Engineer to join the A-STAR Lab. The right candidate will work across the lab's surgical AI portfolio (computer vision, decision support, and validation) alongside our research fellows and clinical collaborators.",
-    photo: "",
-    initials: "",
+    affiliation: "A-STAR Lab · University of North Texas",
+    bio: "Jubair Rifat is an AI engineer with the A-STAR Lab. He is a Ph.D. student in Computer Science and Engineering at the University of North Texas, where his research in the Biocomputing Lab centers on machine learning, deep learning, and bioinformatics, including interpretable deep learning models that integrate multi-omics data to predict disease.",
+    photo: "/team/jubair-rifat.jpg",
+    initials: "J.R.",
     links: {
-      profile:
-        "https://jobs.mayoclinic.org/job/rochester/research-fellow-in-surgical-ai/33647/92856889248",
+      linkedin: "https://www.linkedin.com/in/jubair-ibn-malik-rifat-a5b576109/",
+      scholar: "https://scholar.google.com/citations?user=FGjE6vcAAAAJ",
     },
-    researchFocus: ["Position open: apply via Mayo Careers"],
+    researchFocus: [
+      "Machine learning & deep learning",
+      "Interpretable AI models",
+      "Bioinformatics & multi-omics",
+    ],
     featured: true,
     order: 8,
-    isOpenPosition: true,
-    openPositionUrl:
-      "https://jobs.mayoclinic.org/job/rochester/research-fellow-in-surgical-ai/33647/92856889248",
   },
 ];
 
