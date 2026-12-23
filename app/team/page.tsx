@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { activeMainTeam, mainTeam, collaboratorTeam } from "@/lib/team";
+import { activeMainTeam, mainTeam, collaboratorTeam, alumniTeam } from "@/lib/team";
 import { TeamRosterRow } from "@/components/lab/team-roster-row";
 import { TeamShaderBg } from "@/components/ui/team-shader-bg";
 import { pageMetadata } from "@/lib/metadata";
@@ -47,8 +47,8 @@ export default function TeamPage() {
         </h1>
         <p className="text-lead mt-6">
           A-STAR is a collaboration across surgical practice, artificial intelligence research, and
-          engineering. Below: the core lab, our research fellows and engineers, and our
-          institutional collaborators.
+          engineering. Below: the core lab, our research fellows and engineers, our
+          institutional collaborators, and lab alumni.
         </p>
       </header>
 
@@ -89,6 +89,30 @@ export default function TeamPage() {
           </p>
           <div className="divide-y divide-[var(--color-border)]">
             {collaboratorTeam.map((member, idx) => (
+              <TeamRosterRow key={member.slug} member={member} index={idx + 1} variant="collaborator" />
+            ))}
+          </div>
+        </section>
+      )}
+
+      {alumniTeam.length > 0 && (
+        <section id="alumni" className="relative z-10 mt-24 scroll-mt-24">
+          <div className="mb-10 flex items-baseline justify-between gap-4">
+            <h2
+              className="font-display text-3xl font-semibold tracking-normal"
+              style={{ letterSpacing: "0" }}
+            >
+              Alumni
+            </h2>
+            <span className="text-sm text-[var(--color-muted-foreground)]">
+              {alumniTeam.length} {alumniTeam.length === 1 ? "member" : "members"}
+            </span>
+          </div>
+          <p className="mb-10 max-w-2xl text-sm text-[var(--color-muted-foreground)]">
+            Former A-STAR Lab members who continue their work in surgery and research.
+          </p>
+          <div className="divide-y divide-[var(--color-border)]">
+            {alumniTeam.map((member, idx) => (
               <TeamRosterRow key={member.slug} member={member} index={idx + 1} variant="collaborator" />
             ))}
           </div>
